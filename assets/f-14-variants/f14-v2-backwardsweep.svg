@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Wingman fighter — marked-up wing design — backward</title>
+  <desc id="description">New variant following the black contour in f-14-backward-simplified.jpg, mirrored to both sides. The front red circle defines the wing pivot area; the rear circle is ignored. Both new settings share the same enlarged wing panels, fixed fuselage, tail and canopy. Navy #142B53 and red #E63946 aircraft on white.</desc>
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <g transform="translate(256 36) scale(1.73228) translate(-162 -46)">
+    <path d="M 162 46 C 157.333 58.6667 154.333 71.6667 153 85 L 152 126 L 141 126 L 137 147 L 76.851562 250.35547 C 79.616828 258.11883 86.389302 267.63058 97.167969 278.89258 L 130.56055 235.68164 L 130.74023 240.73828 L 97 286 L 101 298 L 130 294 L 135.49414 284.38477 L 137 288 L 151 289 L 155 282 L 157 299 L 162 299 L 167 299 L 169 282 L 173 289 L 187 288 L 188.50586 284.38477 L 194 294 L 223 298 L 227 286 L 193.25977 240.73828 L 193.43945 235.68164 L 226.83203 278.89258 C 237.6107 267.63058 244.38317 258.11883 247.14844 250.35547 L 187 147 L 183 126 L 172 126 L 171 85 C 169.667 71.6667 166.667 58.6667 162 46 z " transform="" fill="#142B53"/>
+    <path d="M162 73 Q157 77 157 86 L156 110 Q159 116 162 116 Q165 116 168 110 L167 86 Q167 77 162 73 Z" fill="#E63946"/>
+  </g>
+</svg>

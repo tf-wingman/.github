@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">F-14 Tomcat — wings forward — matched shoulders</title>
+  <desc id="description">New forward-wing variant: only the left and right shoulder edges ahead of the wings are aligned with the backward-wing outline. Wing leading edges, canopy, nose and tail retain their original geometry. The left half is mirrored exactly onto the right half. Wingman navy #142B53 airframe and red #E63946 canopy on a white background.</desc>
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <g transform="translate(256 36) scale(1.73228) translate(-162 -46)">
+    <path d="M162 46 C157.333 58.6667 154.333 71.6667 153 85 L152 126 L141 126 L137 147 L119.21864393 189.28326116 L43 217 C41 218.333 39.3333 224 38 234 L130.252 227.057 L130.74 240.738 L97 286 L101 298 L130 294 L135.494 284.385 L137 288 L151 289 L155 282 L157 299 L162 299 L167 299 L169 282 L173 289 L187 288 L188.506 284.385 L194 294 L223 298 L227 286 L193.26 240.738 L193.748 227.057 L286 234 C284.667 224 283 218.333 281 217 L204.78135607 189.28326116 L187 147 L183 126 L172 126 L171 85 C169.667 71.6667 166.667 58.6667 162 46 Z" fill="#142B53"/>
+    <path d="M162 73 Q157 77 157 86 L156 110 Q159 116 162 116 Q165 116 168 110 L167 86 Q167 77 162 73 Z" fill="#E63946"/>
+  </g>
+</svg>
