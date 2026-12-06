@@ -1,49 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
   <title id="title">Project Wingman — For the glory of mankind</title>
-  <desc id="description">The four original Wingman aircraft, mirrored into finger-four left formation with their original spacing, fly above the curved surface of Earth. A red sun rises on the left. Project Wingman. For the glory of mankind.</desc>
+  <desc id="description">Four separated Wingman aircraft fly upward above a red circle and halo. The leader is centred over the circle; the two red jets are mirrored about its centreline with equal halo clearance. The last navy aircraft flies lower-left, clear of the halo. Project Wingman. For the glory of mankind.</desc>
   <defs>
-    <linearGradient id="sky" x2="0" y2="1">
-      <stop stop-color="#FAF7EF"/>
-      <stop offset="1" stop-color="#EDE8DD"/>
-    </linearGradient>
-    <linearGradient id="sun" x2="0" y2="1">
-      <stop stop-color="#E63946"/>
-      <stop offset="1" stop-color="#F17B60"/>
-    </linearGradient>
-    <linearGradient id="earth" x2="0" y2="1">
-      <stop stop-color="#142B53"/>
-      <stop offset="1" stop-color="#0B1B35"/>
-    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#FAF7EF"/><stop offset="1" stop-color="#EDE8DD"/></linearGradient>
     <clipPath id="frame"><path d="M0 0H1600V560H0Z"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
     <path fill="url(#sky)" d="M0 0H1600V560H0Z"/>
 
-    <!-- Dawn behind the horizon. The offset ring suggests the reach of sunlight. -->
-    <circle cx="254" cy="415" r="197" fill="none" stroke="#E63946" stroke-opacity=".13"/>
-    <circle cx="254" cy="415" r="174" fill="url(#sun)"/>
+    <!-- A simple planetary outline and a lighter outer halo at the bottom edge. -->
+    <circle cx="390" cy="650" r="315" fill="none" stroke="#E63946" stroke-opacity=".2" stroke-width="2"/>
+    <circle cx="390" cy="650" r="300" fill="none" stroke="#E63946" stroke-width="15"/>
 
-    <!-- Preserve every path and relative position from assets/wingman.svg.
-         Mirror and scale the entire formation as one unit. -->
-    <g transform="translate(505 62) rotate(26) scale(-2.1 2.1) translate(-80 -16)">
-      <path fill="#142B53" d="M80 16 116 99 91 88 80 114 69 88 44 99Z"/>
-      <path fill="#E63946" d="M80 40 87 70 80 82 73 70Z M38 67 58 125 40 119 33 140 28 118 10 124Z M122 67 150 124 132 118 127 140 120 119 102 125Z"/>
-      <path fill="#142B53" transform="translate(29 37)" d="M122 67 150 124 132 118 127 140 120 119 102 125Z"/>
-    </g>
-
-    <g fill="#142B53" font-family="Arial, Helvetica, sans-serif">
-      <path fill="#E63946" d="M798 85H858V91H798Z"/>
-      <text x="798" y="143" font-size="28" font-weight="400" letter-spacing="6">PROJECT</text>
-      <text x="790" y="244" font-size="100" font-weight="700" letter-spacing="7">WINGMAN</text>
-      <g font-size="32" font-weight="400" letter-spacing="4">
-        <text x="798" y="308">FOR THE GLORY</text>
-        <text x="798" y="355">OF MANKIND.</text>
+    <!-- Preserve the mirrored logo's original horizontal offsets at scale 2.05,
+         adding 34px to each adjacent centreline gap: x=176.45,269.9,390,510.1.
+         The leader and red pair remain centred about the ring at x=390. -->
+    <g id="squadron" transform="translate(0 40)">
+      <g id="leading-aircraft" transform="translate(390 40) scale(2.05) translate(-80 -16)">
+        <path fill="#142B53" d="M80 16 116 99 91 88 80 114 69 88 44 99Z"/>
+        <path fill="#E63946" d="M80 40 87 70 80 82 73 70Z"/>
+      </g>
+      <g id="left-red-aircraft" transform="translate(269.9 144.55) scale(2.05) translate(-38 -67)">
+        <path fill="#E63946" d="M38 67 58 125 40 119 33 140 28 118 10 124Z"/>
+      </g>
+      <g id="right-red-aircraft" transform="translate(780 0) scale(-1 1)">
+        <path fill="#E63946" transform="translate(269.9 144.55) scale(2.05) translate(-38 -67)" d="M38 67 58 125 40 119 33 140 28 118 10 124Z"/>
+      </g>
+      <g id="lower-left-aircraft" transform="translate(176.45 220.4) scale(-2.05 2.05) translate(-122 -67)">
+        <path fill="#142B53" d="M122 67 150 124 132 118 127 140 120 119 102 125Z"/>
       </g>
     </g>
 
-    <!-- A single planetary arc keeps the surface abstract. -->
-    <path d="M-160 550Q720 258 1760 550" fill="none" stroke="#E63946" stroke-opacity=".16" stroke-width="18"/>
-    <path d="M-160 550Q720 258 1760 550V610H-160Z" fill="url(#earth)"/>
-    <path d="M-160 550Q720 258 1760 550" fill="none" stroke="#8194AF" stroke-width="1.5"/>
+    <g fill="#142B53" font-family="Arial, Helvetica, sans-serif">
+      <path fill="#E63946" d="M704 145H764V151H704Z"/>
+      <text x="698" y="250" font-size="70" font-weight="700" letter-spacing="2">PROJECT WINGMAN</text>
+      <text x="704" y="315" font-size="28" font-weight="400" letter-spacing="2">FOR THE GLORY OF MANKIND.</text>
+    </g>
   </g>
 </svg>
