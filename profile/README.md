@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/tf-wingman/.github/main/assets/wingman-banner.svg" alt="Project Wingman — For the glory of mankind" width="100%">
+<img src="https://raw.githubusercontent.com/tf-wingman/.github/main/assets/wingman-banner.svg" alt="Project Wingman — Agent fleet. For the glory of mankind." width="100%">
 
 ## Hi there 👋
 
