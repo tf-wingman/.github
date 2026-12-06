@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title description">
-  <title id="title">Wingman — For the glory of mankind</title>
-  <desc id="description">Four angular stealth aircraft fly in finger-four left formation above the curved surface of Earth. A red sun rises on the left. Wingman. For the glory of mankind.</desc>
+  <title id="title">Project Wingman</title>
+  <desc id="description">The four original Wingman aircraft, mirrored into finger-four left formation with their original spacing, fly above the curved surface of Earth. A red sun rises on the left. Project Wingman.</desc>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#FAF7EF"/>
@@ -14,8 +14,6 @@
       <stop stop-color="#142B53"/>
       <stop offset="1" stop-color="#0B1B35"/>
     </linearGradient>
-    <!-- The original logo's leading-aircraft silhouette, centred on its nose. -->
-    <path id="jet" d="M0 0 36 83 11 72 0 98 -11 72 -36 83Z"/>
     <clipPath id="frame"><path d="M0 0H1600V560H0Z"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
@@ -25,28 +23,18 @@
     <circle cx="254" cy="415" r="197" fill="none" stroke="#E63946" stroke-opacity=".13"/>
     <circle cx="254" cy="415" r="174" fill="url(#sun)"/>
 
-    <!-- Mirror the logo's right-hand four-ship arrangement to put the outer
-         wingman on the left. All four aircraft share the same flight heading. -->
-    <g transform="translate(516 62) rotate(26) scale(1.15)">
-      <g transform="translate(-230 200)" fill="#142B53">
-        <use href="#jet"/>
-        <path d="M0 24 7 54 0 66 -7 54Z" fill="#E63946"/>
-      </g>
-      <g transform="translate(-115 100)" fill="#E63946"><use href="#jet"/></g>
-      <g transform="translate(115 100)" fill="#E63946"><use href="#jet"/></g>
-      <g fill="#142B53">
-        <use href="#jet"/>
-        <path d="M0 24 7 54 0 66 -7 54Z" fill="#E63946"/>
-      </g>
+    <!-- Preserve every path and relative position from assets/wingman.svg.
+         Mirror and scale the entire formation as one unit. -->
+    <g transform="translate(505 62) rotate(26) scale(-2.1 2.1) translate(-80 -16)">
+      <path fill="#142B53" d="M80 16 116 99 91 88 80 114 69 88 44 99Z"/>
+      <path fill="#E63946" d="M80 40 87 70 80 82 73 70Z M38 67 58 125 40 119 33 140 28 118 10 124Z M122 67 150 124 132 118 127 140 120 119 102 125Z"/>
+      <path fill="#142B53" transform="translate(29 37)" d="M122 67 150 124 132 118 127 140 120 119 102 125Z"/>
     </g>
 
     <g fill="#142B53" font-family="Arial, Helvetica, sans-serif">
       <path fill="#E63946" d="M798 133H858V139H798Z"/>
-      <text x="790" y="244" font-size="100" font-weight="700" letter-spacing="7">WINGMAN</text>
-      <g font-size="32" font-weight="400" letter-spacing="4">
-        <text x="798" y="308">FOR THE GLORY</text>
-        <text x="798" y="355">OF MANKIND.</text>
-      </g>
+      <text x="798" y="201" font-size="32" font-weight="400" letter-spacing="6">PROJECT</text>
+      <text x="790" y="309" font-size="100" font-weight="700" letter-spacing="7">WINGMAN</text>
     </g>
 
     <!-- A single planetary arc keeps the surface abstract. -->
